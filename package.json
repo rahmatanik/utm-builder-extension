@@ -1,0 +1,11 @@
+{
+  "name": "utm-builder-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "zip": "zip -r utm-builder.zip manifest.json popup.html popup.css popup.js utm.js"
+  },
+  "license": "MIT"
+}

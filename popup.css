@@ -1,0 +1,14 @@
+:root { --accent: #2563eb; --border: #d4d4d8; font: 13px/1.4 system-ui, sans-serif; color-scheme: light dark; }
+body { width: 360px; margin: 0; padding: 12px; }
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+h1 { font-size: 15px; margin: 0; }
+label { display: block; margin: 6px 0; font-weight: 600; }
+label input { display: block; width: 100%; box-sizing: border-box; margin-top: 2px; padding: 6px 8px; border: 1px solid var(--border); border-radius: 6px; font: inherit; }
+label.check { font-weight: 400; display: flex; gap: 6px; align-items: center; }
+label.check input { width: auto; margin: 0; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+output { display: block; word-break: break-all; background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 6px; padding: 8px; min-height: 36px; font-family: ui-monospace, monospace; font-size: 12px; }
+#errors { color: #dc2626; padding-left: 18px; margin: 6px 0; }
+footer { display: flex; gap: 6px; }
+button { flex: 1; padding: 7px; border: 0; border-radius: 6px; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
+button.secondary { background: transparent; color: var(--accent); border: 1px solid var(--accent); }

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header><h1>UTM Builder</h1><select id="preset" aria-label="Preset"><option value="">Presets…</option></select></header>
+  <form id="form" autocomplete="off">
+    <label>Source *<input name="utm_source" list="sources" placeholder="facebook"></label>
+    <label>Medium *<input name="utm_medium" list="mediums" placeholder="cpc"></label>
+    <label>Campaign *<input name="utm_campaign" placeholder="black-friday-2026"></label>
+    <div class="row">
+      <label>Term<input name="utm_term" placeholder="running shoes"></label>
+      <label>Content<input name="utm_content" placeholder="carousel-a"></label>
+    </div>
+    <label class="check"><input type="checkbox" id="normalize" checked> Normalize (lower-case, dashes)</label>
+  </form>
+  <datalist id="sources"><option>google</option><option>facebook</option><option>instagram</option><option>linkedin</option><option>newsletter</option><option>whatsapp</option></datalist>
+  <datalist id="mediums"><option>cpc</option><option>email</option><option>social</option><option>organic-social</option><option>affiliate</option><option>referral</option></datalist>
+  <output id="result" aria-live="polite"></output>
+  <ul id="errors"></ul>
+  <footer>
+    <button id="copy" type="button">Copy link</button>
+    <button id="save" type="button" class="secondary">Save preset</button>
+    <button id="clean" type="button" class="secondary" title="Copy the page URL without UTM tags">Copy clean URL</button>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
